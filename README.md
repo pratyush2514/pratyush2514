@@ -1,135 +1,70 @@
 <div align="center">
-
-<a href="https://github-readme-orcin.vercel.app/">
-  <img src="./asset/room.svg" width="100%" alt="the quiet room — a pixel cat, a rubber duck, and an agent that asks first" />
-</a>
-
-<sub><code>● the quiet room · 3 residents online · <a href="https://github-readme-orcin.vercel.app/">enter the room ↗</a></code></sub>
-
-<br /><br />
-
-<img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=60&duration=4000&pause=2000&color=ECE8F6&center=true&vCenter=true&width=720&height=90&lines=pratyush+rastogi" alt="pratyush rastogi" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=720&lines=building+the+quiet+systems+that+hold+the+loud+ones.;ai+agents+are+fast.+i+make+sure+they+ask+first.;rust+clis+%C2%B7+go+gateways+%C2%B7+interfaces+that+feel+intentional.;pune+%E2%80%94+wednesday+solutions." alt="typing tagline" />
-
-<sub><code>engineer · designer · occasional shitposter</code></sub>
-
-<br /><br />
-
-[![enter the room](https://img.shields.io/badge/enter_the_quiet_room-↗-8B5CF6?style=flat-square&labelColor=110F1A)](https://github-readme-orcin.vercel.app/)
-[![portfolio](https://img.shields.io/badge/portfolio-↗-C4B5FD?style=flat-square&labelColor=110F1A)](https://pratyush-dev-one.vercel.app/)
-[![x](https://img.shields.io/badge/x-@Pratyusshmd-FDBA8C?style=flat-square&labelColor=110F1A)](https://x.com/Pratyusshmd)
-[![linkedin](https://img.shields.io/badge/linkedin-pratyushrastogi05-7EF0D4?style=flat-square&labelColor=110F1A)](https://linkedin.com/in/pratyushrastogi05)
-[![peerlist](https://img.shields.io/badge/peerlist-pratyush05-ECE8F6?style=flat-square&labelColor=110F1A)](https://peerlist.io/pratyush05)
-
+  <h1>Hey, I'm Pratyush Rastogi!</h1>
+  <strong>Software Engineer · Developer Tools</strong>
+  <p>I build tools that help developers see what’s running on their machines<br>and decide what AI agents can change in production.</p>
+  <p>
+    <a href="https://pratyush-dev-one.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+    <a href="https://linkedin.com/in/pratyushrastogi05">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://peerlist.io/pratyush05">Peerlist</a> &nbsp;·&nbsp;
+    <a href="https://x.com/Pratyusshmd">X</a>
+  </p>
+  <a href="https://github-readme-orcin.vercel.app/">
+    <img src="./asset/room.svg" width="100%" alt="The Quiet Room, a pixel art workspace with a cat, a rubber duck and a floating AI agent">
+  </a>
+  <br>
+  <sub><a href="https://github-readme-orcin.vercel.app/">Enter the Quiet Room ↗</a> &nbsp;·&nbsp; Approve or block an agent’s SQL request.</sub>
 </div>
 
-<br />
+## Featured projects
 
-### the quiet room &nbsp;<sub><code>01</code></sub>
+### [Backstop](https://github.com/pratyush2514/Backstop) &nbsp; <sub><code>Go</code> <code>PostgreSQL</code></sub>
 
-most of the interesting work happens in the gap between what an agent *can* do and what it *should* do.
+What happens when an AI agent tries to run `DROP TABLE`? Backstop pauses risky SQL for human approval and can restore supported tables from verified recovery points.
 
-i build in that gap.
+### [portopsy](https://github.com/pratyush2514/portopsy) &nbsp; <sub><code>Rust</code> <code>Linux</code></sub>
 
-systems that intercept, classify, and hold, then wait for a human before the irreversible thing happens. tools that tell you exactly what's on the other side of a port before you touch it. interfaces that feel deliberate instead of generated.
+“Address already in use” tells you very little. This CLI traces a busy port back to the process, launch command and project directory so you can decide what to stop.
 
-<br />
+### [CleanMyData](https://github.com/pratyush2514/Clean-My-Data) &nbsp; <sub><code>Python</code> <code>Streamlit</code></sub>
 
-### try the gate &nbsp;<sub><code>02</code></sub>
+Upload a CSV, check column types, remove rows with missing values and chart category counts in your browser.
 
-~~~diff
-  agent>    DROP TABLE users;
-  backstop: destructive write detected. classifying…
-- risk:     irreversible · scope: production
-  backstop: holding. waiting for a human.
-+ human:    hold.
-+ backstop: the table lives another day.
-~~~
+## Tech stack
 
-<sub>want to press the buttons yourself? <a href="https://github-readme-orcin.vercel.app/">try the live gate ↗</a></sub>
+**Languages**
 
-<br /><br />
+<p>
+  <img alt="Go" src="https://img.shields.io/badge/Go-30264C?style=for-the-badge&logo=go&logoColor=D2BEFF">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-30264C?style=for-the-badge&logo=rust&logoColor=D2BEFF">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-30264C?style=for-the-badge&logo=typescript&logoColor=D2BEFF">
+  <img alt="Python" src="https://img.shields.io/badge/Python-30264C?style=for-the-badge&logo=python&logoColor=D2BEFF">
+  <img alt="Java" src="https://img.shields.io/badge/Java-30264C?style=for-the-badge&logo=openjdk&logoColor=D2BEFF">
+</p>
 
-### currently shipping &nbsp;<sub><code>03</code></sub>
+**Frameworks and runtimes**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-143B3C?style=for-the-badge&logo=react&logoColor=84EAD6">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-143B3C?style=for-the-badge&logo=nextdotjs&logoColor=84EAD6">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-143B3C?style=for-the-badge&logo=nodedotjs&logoColor=84EAD6">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-143B3C?style=for-the-badge&logo=springboot&logoColor=84EAD6">
+</p>
 
-**[backstop](https://github.com/pratyush2514/Backstop)**<br />
-<sub><code>go · postgres · ast</code></sub>
+**Databases and infrastructure**
 
-last line of defense between an ai agent and production postgres. ast risk classification, human gates on destructive writes, snapshot recovery when something still gets through.
+<p>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-472C27?style=for-the-badge&logo=postgresql&logoColor=FFBE96">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-472C27?style=for-the-badge&logo=docker&logoColor=FFBE96">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-472C27?style=for-the-badge&logo=linux&logoColor=FFBE96">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-472C27?style=for-the-badge">
+</p>
 
-</td>
-<td width="50%" valign="top">
+## GitHub activity
 
-**[portopsy](https://github.com/pratyush2514/portopsy)**<br />
-<sub><code>rust · cli</code></sub>
+<p align="center">
+  <a href="https://github.com/pratyush2514?tab=repositories">
+    <img alt="Pratyush’s GitHub contributions and streaks" src="https://streak-stats.demolab.com?user=pratyush2514&hide_border=true&disable_animations=true&background=151126&ring=C4B5FD&fire=FDBA8C&currStreakLabel=C4B5FD&sideLabels=7EF0D4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CFC7E3&stroke=483C65">
+  </a>
+</p>
 
-answers "who actually owns this port?" with process trees, working directories, and cgroups. read-only by design.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[clean-my-data](https://github.com/pratyush2514/Clean-My-Data)**<br />
-<sub><code>python · data</code></sub>
-
-turns noisy csvs into stats, charts, and reports without the usual spreadsheet archaeology.
-
-</td>
-<td width="50%" valign="top">
-
-**pulseboard**<br />
-<sub><code>realtime · slack</code></sub>
-
-real-time slack sentiment and tension surface. shipped at wednesday solutions.
-
-</td>
-</tr>
-</table>
-
-<br />
-
-### the tools &nbsp;<sub><code>04</code></sub>
-
-<sub>languages</sub><br />
-`java` `typescript` `python` `go` `rust`
-
-<sub>frameworks</sub><br />
-`spring boot` `react` `next.js` `node.js`
-
-<sub>infra</sub><br />
-`postgresql` `docker` `aws` `linux`
-
-<br />
-
-### signal &nbsp;<sub><code>05</code></sub>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pratyush2514&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=09080f&title_color=c4b5fd&text_color=857e9c&icon_color=fdba8c" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratyush2514&layout=compact&hide_border=true&langs_count=8&bg_color=09080f&title_color=c4b5fd&text_color=857e9c" height="165" alt="top languages" />
-
-</div>
-
-<br />
-
-### elsewhere &nbsp;<sub><code>06</code></sub>
-
-on [x](https://x.com/Pratyusshmd) you'll find the other half: the design notes, the early-morning drives, the moments where the model does something unexpectedly correct, and the occasional post that doesn't try to sound like a product update.
-
-<br />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Instrument+Serif&size=30&duration=3500&pause=3000&color=FDBA8C&center=true&vCenter=true&width=600&lines=more+shipping.+fewer+dropped+tables." alt="more shipping. fewer dropped tables." />
-
-<sub><code>the cat is still on the keyboard.</code></sub>
-
-[the quiet room](https://github-readme-orcin.vercel.app/) · [portfolio](https://pratyush-dev-one.vercel.app/) · [x](https://x.com/Pratyusshmd) · [linkedin](https://linkedin.com/in/pratyushrastogi05)
-
-</div>
+<p align="center"><a href="https://github.com/pratyush2514?tab=repositories">Browse all repositories ↗</a></p>
