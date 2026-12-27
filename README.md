@@ -1,70 +1,84 @@
 <div align="center">
-  <h1>Hey, I'm Pratyush Rastogi!</h1>
-  <strong>Software Engineer · Developer Tools</strong>
-  <p>I build tools that help developers see what’s running on their machines<br>and decide what AI agents can change in production.</p>
-  <p>
-    <a href="https://pratyush-dev-one.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/pratyushrastogi05">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://peerlist.io/pratyush05">Peerlist</a> &nbsp;·&nbsp;
-    <a href="https://x.com/Pratyusshmd">X</a>
-  </p>
-  <a href="https://github-readme-orcin.vercel.app/">
-    <img src="./asset/room.svg" width="100%" alt="The Quiet Room, a pixel art workspace with a cat, a rubber duck and a floating AI agent">
-  </a>
-  <br>
-  <sub><a href="https://github-readme-orcin.vercel.app/">Enter the Quiet Room ↗</a> &nbsp;·&nbsp; Approve or block an agent’s SQL request.</sub>
+  <h1>Hey there, I'm Pratyush!</h1>
+  <h3>Software Engineer | Full-Stack Developer | Developer Tools</h3>
+  <p>I build tools for the moments when you need to know exactly what’s happening under the hood. That might mean tracing a busy port to its process or catching a risky SQL query before an AI agent runs it.</p>
+  <h4>Profile Views</h4>
+  <img src="https://live-counter-n898.onrender.com/count/pratyush2514?theme=dungeon_rpg&pad=8" width="100%" alt="Pratyush’s profile view counter in pixel art">
+  <p>Powered by <a href="https://live-counter-n898.onrender.com/">Live Counter</a> · <a href="https://github.com/CodeMasterAbhishek">@CodeMasterAbhishek</a></p>
 </div>
 
-## Featured projects
+---
 
-### [Backstop](https://github.com/pratyush2514/Backstop) &nbsp; <sub><code>Go</code> <code>PostgreSQL</code></sub>
+### Areas of Expertise
 
-What happens when an AI agent tries to run `DROP TABLE`? Backstop pauses risky SQL for human approval and can restore supported tables from verified recovery points.
+- **AI agent safety** — I build approval and recovery tools for agents that work with production databases.
+- **Linux tooling** — I write Rust CLIs that connect sockets and processes to the projects that started them.
+- **Full-stack development** — I build React and Next.js interfaces backed by APIs in Go, Node.js and .NET.
+- **Data visualization** — I use Python and Streamlit to turn raw CSV files into interactive charts and summaries.
+- **Workflow automation** — I connect APIs with n8n to automate repetitive tasks in ad campaigns.
 
-### [portopsy](https://github.com/pratyush2514/portopsy) &nbsp; <sub><code>Rust</code> <code>Linux</code></sub>
-
-“Address already in use” tells you very little. This CLI traces a busy port back to the process, launch command and project directory so you can decide what to stop.
-
-### [CleanMyData](https://github.com/pratyush2514/Clean-My-Data) &nbsp; <sub><code>Python</code> <code>Streamlit</code></sub>
-
-Upload a CSV, check column types, remove rows with missing values and chart category counts in your browser.
-
-## Tech stack
+### Technical Arsenal
 
 **Languages**
 
 <p>
-  <img alt="Go" src="https://img.shields.io/badge/Go-30264C?style=for-the-badge&logo=go&logoColor=D2BEFF">
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-30264C?style=for-the-badge&logo=rust&logoColor=D2BEFF">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-30264C?style=for-the-badge&logo=typescript&logoColor=D2BEFF">
-  <img alt="Python" src="https://img.shields.io/badge/Python-30264C?style=for-the-badge&logo=python&logoColor=D2BEFF">
-  <img alt="Java" src="https://img.shields.io/badge/Java-30264C?style=for-the-badge&logo=openjdk&logoColor=D2BEFF">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/Rust-181818?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
 </p>
 
-**Frameworks and runtimes**
+**Libraries & Frameworks**
 
 <p>
-  <img alt="React" src="https://img.shields.io/badge/React-143B3C?style=for-the-badge&logo=react&logoColor=84EAD6">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-143B3C?style=for-the-badge&logo=nextdotjs&logoColor=84EAD6">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-143B3C?style=for-the-badge&logo=nodedotjs&logoColor=84EAD6">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-143B3C?style=for-the-badge&logo=springboot&logoColor=84EAD6">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
 </p>
 
-**Databases and infrastructure**
+**Data & Visualization**
 
 <p>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-472C27?style=for-the-badge&logo=postgresql&logoColor=FFBE96">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-472C27?style=for-the-badge&logo=docker&logoColor=FFBE96">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-472C27?style=for-the-badge&logo=linux&logoColor=FFBE96">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-472C27?style=for-the-badge">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
 </p>
 
-## GitHub activity
+**Tools, Platforms & Infrastructure**
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+</p>
+
+### GitHub Stats
 
 <p align="center">
   <a href="https://github.com/pratyush2514?tab=repositories">
-    <img alt="Pratyush’s GitHub contributions and streaks" src="https://streak-stats.demolab.com?user=pratyush2514&hide_border=true&disable_animations=true&background=151126&ring=C4B5FD&fire=FDBA8C&currStreakLabel=C4B5FD&sideLabels=7EF0D4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=CFC7E3&stroke=483C65">
+    <img src="https://streak-stats.demolab.com?user=pratyush2514&theme=radical&hide_border=true&disable_animations=true" alt="Pratyush’s GitHub contributions, current streak and longest streak">
   </a>
 </p>
 
-<p align="center"><a href="https://github.com/pratyush2514?tab=repositories">Browse all repositories ↗</a></p>
+### Featured Projects
+
+- **[Backstop](https://github.com/pratyush2514/Backstop)** — A PostgreSQL gateway that pauses risky SQL for human approval and can restore supported tables from verified recovery points.
+- **[portopsy](https://github.com/pratyush2514/portopsy)** — A Linux CLI that answers “What’s using port 3000?” with the process, launch command and working directory.
+- **[The Quiet Room](https://github-readme-orcin.vercel.app/)** — A pixel-art playground where you decide which SQL requests an AI agent can run.
+- **[CleanMyData](https://github.com/pratyush2514/Clean-My-Data)** — A browser app for inspecting CSVs, removing missing values and charting category counts.
+- **[Unit Conversion API](https://github.com/pratyush2514/unit-conversion-api)** — An ASP.NET Core API for converting length, mass and temperature between measurement systems.
+
+---
+
+<p align="center">
+  <strong><a href="https://pratyush-dev-one.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://linkedin.com/in/pratyushrastogi05">LinkedIn</a> &nbsp; · &nbsp; <a href="https://peerlist.io/pratyush05">Peerlist</a> &nbsp; · &nbsp; <a href="https://x.com/Pratyusshmd">X</a></strong>
+</p>
