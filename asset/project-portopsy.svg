@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="346" viewBox="0 0 1200 346">
+ <defs>
+ <radialGradient id="halo"><stop stop-color="#b497ff" stop-opacity=".22"/><stop offset="1" stop-color="#b497ff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="body" x2="1" y2="1"><stop stop-color="#b497ff" stop-opacity=".43"/><stop offset="1" stop-color="#b497ff" stop-opacity=".03"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.15" fill="#b497ff" opacity=".2"/></pattern>
+ <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h5" stroke="#b497ff" opacity=".4"/></pattern>
+ <filter id="shine" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>text{font-family:Consolas,'Liberation Mono',monospace}.big{font-family:'Segoe UI',Arial,sans-serif;font-weight:700;letter-spacing:-3px}.desc{font-family:'Segoe UI',Arial,sans-serif}@media(prefers-reduced-motion:no-preference){.spin{transform-origin:939px 173px;animation:s 12s linear infinite}.dash{animation:d 3s linear infinite}.pulse{animation:p 2s ease-in-out infinite alternate}@keyframes s{to{transform:rotate(360deg)}}@keyframes d{to{stroke-dashoffset:-90}}@keyframes p{to{opacity:.3}}}</style></defs>
+ <rect width="1200" height="346" fill="#070b14"/>
+<rect x="664" width="536" height="346" fill="url(#grid)"/><ellipse cx="930" cy="176" rx="278" ry="224" fill="url(#halo)"/>
+<text x="60" y="66" fill="#b497ff" font-size="26" class="" text-anchor="start" letter-spacing="2" font-weight="bold">02  /  LINUX CLI</text>
+<text x="56" y="162" fill="#f0f5ff" font-size="83" class="big" text-anchor="start" >portopsy</text>
+<text x="60" y="223" fill="#f0f5ff" font-size="40" class="desc" text-anchor="start" >Find who owns a port.</text>
+<text x="60" y="298" fill="#bac7d9" font-size="30" class="" text-anchor="start" >Rust  /  Linux</text>
+<path d="M1133 63l23 -23m-23 0h23v23" stroke="#b497ff" stroke-width="4" fill="none" />
+<circle cx="939" cy="173" r="38" stroke="#b497ff" fill="none" opacity=".53"/>
+<circle cx="939" cy="173" r="76" stroke="#b497ff" fill="none" opacity=".53"/>
+<circle cx="939" cy="173" r="114" stroke="#b497ff" fill="none" opacity=".53"/>
+<circle cx="939" cy="173" r="143" stroke="#b497ff" fill="none" opacity=".53"/>
+<circle cx="939" cy="173" r="151" stroke="#b497ff" fill="none" stroke-width="6" stroke-dasharray="1 9"/>
+<path d="M939 173l0.0 143.0" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<path d="M939 173l101.1 101.1" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<path d="M939 173l143.0 0.0" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<path d="M939 173l101.1 -101.1" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<path d="M939 173l0.0 -143.0" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<path d="M939 173l-101.1 -101.1" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<path d="M939 173l-143.0 -0.0" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<path d="M939 173l-101.1 101.1" stroke="#b497ff" stroke-width="1" fill="none" opacity=".34"/>
+<g class="spin">
+<path d="M939 173V30a143 143 0 0 1 123.84 71.5Z" stroke="none" stroke-width="0" fill="url(#body)" />
+<path d="M939 173l123.84-71.5" stroke="#b497ff" stroke-width="3" fill="none" filter="url(#shine)"/>
+</g>
+<circle cx="850" cy="122" r="6" stroke="#b497ff" fill="#b497ff" filter="url(#shine)"/>
+<circle cx="850" cy="122" r="14" stroke="#b497ff" fill="none" class="pulse" stroke-width="2"/>
+<circle cx="976" cy="268" r="6" stroke="#b497ff" fill="#b497ff" filter="url(#shine)"/>
+<circle cx="976" cy="268" r="14" stroke="#b497ff" fill="none" class="pulse" stroke-width="2"/>
+<circle cx="892" cy="208" r="6" stroke="#b497ff" fill="#b497ff" filter="url(#shine)"/>
+<circle cx="892" cy="208" r="14" stroke="#b497ff" fill="none" class="pulse" stroke-width="2"/>
+<circle cx="1001" cy="134" r="6" stroke="#b497ff" fill="#b497ff" filter="url(#shine)"/>
+<circle cx="1001" cy="134" r="14" stroke="#b497ff" fill="none" class="pulse" stroke-width="2"/>
+<path d="M1001 134l42-43h109" stroke="#b497ff" stroke-width="2" fill="none" />
+<text x="1050" y="83" fill="#b497ff" font-size="21" class="" text-anchor="start" >:3000</text>
+<path d="M892 208l-55 51H710" stroke="#b497ff" stroke-width="2" fill="none" />
+<text x="710" y="250" fill="#b497ff" font-size="22" class="" text-anchor="start" >node</text>
+</svg>
